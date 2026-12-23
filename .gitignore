@@ -1,0 +1,19 @@
+# Workspace data (do not upload)
+.workbuddy/
+
+# System and editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Temporary files
+_gh_tmp/
+_*_tmp/
+*.tmp
+*.bak
+
+# Local diagnostics / temporary files (underscore prefix in root directory, do not upload)
+/_*
