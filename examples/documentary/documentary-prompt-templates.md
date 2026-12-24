@@ -1,6 +1,6 @@
 ---
 name: omniailab-documentary-templates
-description: Ready-to-use documentary prompt templates including character turnaround, reference lookbook, scene, prop, color palette, first frame, and video - seven copy-pasteable Chinese templates.
+description: Ready-to-use documentary prompt templates including character turnaround, reference lookbook, scene, prop, color palette, first frame, and video - seven copy-pasteable English templates.
 version: 2.4.0
 author: OmniAiLab
 developer: Mochiball

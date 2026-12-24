@@ -139,7 +139,7 @@ Optional support effects: grid growth, stroke wandering, frame assembly, light p
 
 ## 8. PLATE COMPOSITE LOCK
 
-Every live-action status that carries character cards, selling points, or film titles is completed internally and finalized. Prompt Write in natural Chinese:
+Every live-action status that carries character cards, selling points, or film titles is completed internally and finalized. Write the prompt in natural English:
 
 ```text
 PLATE=[Character movement, environment, original camera direction, lens movement, real light source]

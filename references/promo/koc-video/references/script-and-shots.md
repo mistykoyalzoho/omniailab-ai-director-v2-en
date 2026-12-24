@@ -48,7 +48,7 @@ A 15-second Chinese piece usually runs about 40–55 characters, English about 3
 
 Conversations, interviews and podcasts usually work better at 30 seconds or more for establishing the topic, the characters' views and a natural product tie-in, but there is no minimum length. When shorter, write it as a clip worth watching on its own: built around one concrete question and a substantive answer, without forcing product introduction, selling points and CTA all at once; all speakers' lines share the duration budget. With the product temporarily covered, the conversation itself should still be worth listening to. If the host has to push selling points from the very first question, prefer reworking it as a Q&A between friends, a street interview or an ordinary two-person conversation.
 
-Verbatim lines and the entire model generation prompt use `deliverable_language`: English by default for North American/overseas audiences, Chinese by default for domestic audiences, with an explicit user specification taking priority. The user confirmation storyboard uses `working_language`, in which verbatim lines stay in the original `deliverable_language` and are not translated. Exact lines supplied by the user always stay in their original wording. The user's conversation language, the audience's final-film language and the model prompt language are three clearly distinct layers.
+The model generation prompt is written in English. Verbatim lines inside it use `deliverable_language`: English by default for North American/overseas audiences, Chinese by default for domestic audiences, with an explicit user specification taking priority. The user confirmation storyboard uses `working_language`, in which verbatim lines stay in the original `deliverable_language` and are not translated. Exact lines supplied by the user always stay in their original wording. The user's conversation language, the audience's final-film language and the model prompt language are three clearly distinct layers.
 
 ## 2. Design shots from delivery and action
 
@@ -132,7 +132,7 @@ Handheld is not the problem; a lack of shooting logic is. UGC quick captures, se
 - Every cut has an action, information, point-of-view or scene reason; a timecode alone is not a reason.
 - Even with a single shot or few shots, the picture keeps progressing and never holds the same state for long.
 - The complete usage action chain has not lost steps for the sake of stability; complex body or product relationships are organized into independently generatable coverage and stable states.
-- Prompt language matches the target market; character reference, verbatim lines and ref roles are consistent throughout; every character asset, identity anchor and reference mapping is consistent throughout.
+- Prompt is in English and its verbatim lines match the target market's language; character reference, verbatim lines and ref roles are consistent throughout; every character asset, identity anchor and reference mapping is consistent throughout.
 - Every voice matches the speech plan's `speaker`, `source` and `voice_identity`; the same voice across clips reuses the same Voice Lock verbatim.
 
 ---

@@ -17,7 +17,7 @@ Operations manual: https://zcn03zgas1zl.feishu.cn/wiki/P2fhwADXvil24UkNkDCcw1x2n
 
 # Film and Series Openers (Title Sequences)
 
-Compile the user-confirmed film plan, exact text, type system, shots, transitions, visible effects and a complete 15-second score into one Chinese-language prompt ready to submit to MiniMax H3. Default settings: `MiniMax H3 | 15 s | 16:9 | 2K | 24fps | synced music and ambience | bilingual Chinese-English on-screen text`.
+Compile the user-confirmed film plan, exact text, type system, shots, transitions, visible effects and a complete 15-second score into one English-language prompt ready to submit to MiniMax H3. Default settings: `MiniMax H3 | 15 s | 16:9 | 2K | 24fps | synced music and ambience | bilingual Chinese-English on-screen text`.
 
 Assets are optional. Without assets you may propose original fictional characters, worlds, cast and titles, but all original content must first go into a text proposal for the user to confirm; never allude to real celebrities, existing films, existing characters or protected brands.
 
@@ -237,7 +237,7 @@ Display A / Display B / Utility / Marks
 
 Every text card states `trigger → build/reveal → complete → reading hold → one response → exit or carry-over`. Display A, Display B and Utility contrast on at least two visible features; Utility is not a scaled-down Display A.
 
-Every main shot must be completed internally and converted into natural Chinese in the final prompt:
+Every main shot must be completed internally and converted into natural English in the final prompt:
 
 ```text
 camera_origin | size_and_lens | path_axis | foreground_pass | subject_action | endpoint | story_gain | transition_source | cut_point | inherited_item | next_landing
@@ -251,7 +251,7 @@ Complete the `TRANSITION SCORE` while compiling the camera plan, with no separat
 
 1. Confirm MiniMax H3's valid durations, aspect ratios, audio and reference asset limits from the latest capability summary.
 2. Reuse the asset `reference_scope`, single `primary_calibration`, `SEQUENCE_MODE` and single parent template already locked before the proposal; inherit the validated prompt structure, cinematography, type relationships, effects chain, transition seeds and music completeness of the matching case. If an `AD_HOC_STYLE_SUMMARY` exists, fill its visible traits and exclusions into the same template, without starting a separate prompt or adding a Reference, and never let the case's default surface style override the user's own words. Never choose the calibration for the first time only after the user confirms, and never shrink a multi-scene plan back to a single reference-image scene.
-3. Write the Chinese `final_h3_prompt` according to [h3-prompt-contract.md](references/h3-prompt-contract.md). The final prompt keeps only natural language that H3 can directly see, hear and execute.
+3. Write the English `final_h3_prompt` according to [h3-prompt-contract.md](references/h3-prompt-contract.md). The final prompt keeps only natural language that H3 can directly see, hear and execute.
 4. Hard range `5000–7000` characters, target `5600–6500`. Count once after the first draft; if out of range, allow exactly one deterministic trim and count once more. No third count, no back-and-forth rewriting, no live-reporting the count to the user.
 5. Before issuing generation instructions, the following internal results must be explicitly obtained:
 
