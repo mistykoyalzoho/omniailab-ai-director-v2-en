@@ -18,7 +18,7 @@ generate `final_h3_prompt` time to read. The goal is to make H3 Directly execute
 - default:MiniMax H3, 15 Second,16:9, 2K, 24fps, synchronously generate music and environmental sounds.
 - only in `TRAILER_FLOW_STATE=ready_to_compile` and `scope_confirmed=true / design_confirmed=true / reference_scope_confirmed=true / proposal_confirmed=true` Time compilation; there is a reference picture but the purpose is not completed Gate return when Gate 3, does not generate build instructions Prompt.
 - Legal frame sizes, durations and reference modes are subject to the current capability summary.
-- Prompt Use Chinese natural language; on-screen text press `TITLE_BIBLE` Keep your language precise.
+- Write the prompt in natural English; keep on-screen text exactly in the language locked in `TITLE_BIBLE`.
 - hard range `5000–7000` character, target `5600–6500`.
 - Write it in one go according to the stable structure, and count it once after the first draft is completed; when it goes out of bounds, it only does one silent modification, then counts and locks it. The third round of trial calculations, sentence-by-sentence replacement of characters, and live streaming of counts to users are prohibited.
 - When insufficient, add "visible actions, main effects, support feedback, font process, transition cause and effect in the new scene"; when excessive, delete internal fields, repeated adjectives, repeated identities, repeated boundaries and detailed music descriptions. Accurate text, story cause and effect, scene changes and main effects cannot be compressed.
@@ -109,7 +109,7 @@ Propositions must contain observable cause and effect:
 TRAILER STORY: [Subject's current state] → [trigger event] → [hinder/opponent/cost] → [subjective action] → [World or relationship upgrade] → [unresolved issues/choose] → [Title].
 ```
 
-final Prompt Write the causal chain confirmed by the user as a natural Chinese paragraph without retaining the field names. Each major shot advances at least one thing: new action, new evidence, new obstacle, new relationship, new scale, or new suspense. Merely changing scenes, characters walking, characters watching spectacles, character posing, or film titles fading in do not count as plot advancement. After confirmation, no personal relationships, past events, secrets, place names, numbers, disasters or time spans may be added temporarily.
+final Prompt Write the causal chain confirmed by the user as a natural English paragraph without retaining the field names. Each major shot advances at least one thing: new action, new evidence, new obstacle, new relationship, new scale, or new suspense. Merely changing scenes, characters walking, characters watching spectacles, character posing, or film titles fading in do not count as plot advancement. After confirmation, no personal relationships, past events, secrets, place names, numbers, disasters or time spans may be added temporarily.
 
 When watching silently, you must be able to answer: who is the subject, what happened, what are the obstacles, and what questions are left at the end. The subject matter can be kept subtle, but it cannot rely solely on Prompt The text inside explains the plot and scenes but does not correspond to the events.
 
@@ -206,7 +206,7 @@ Different routes use different densities and are no longer shared"5–7 "Slow mo
 
 The film narrative does not apply a unified shot length: it is kept until the character completes an action stage, the environment produces results, the relationship changes, or the text is completely readable before cutting; when action, composition, or spatial information is continuously added within the continuous shot, it can be significantly longer than the status shot of the packaging route. Real shot AE, overhead special effects and the normal state of editing collage are about 0.8–2.2 seconds, short insert 0.25–0.65 Second. All routes avoid leaving only a long title after the events in the first half; the final title segment previews about 1.4–2.0 Second,Opening Title about 1.8–2.4 Second.
 
-First confirm internally shot by shot `camera_origin / size_and_lens / path_axis / foreground_pass / subject_action / endpoint / story_gain / transition_source / cut_point / inherited_item / next_landing`, and then use the following natural Chinese structure to expand:
+First confirm internally shot by shot `camera_origin / size_and_lens / path_axis / foreground_pass / subject_action / endpoint / story_gain / transition_source / cut_point / inherited_item / next_landing`, and then use the following natural English structure to expand:
 
 ```text
 [Lens N|start–end|New information]

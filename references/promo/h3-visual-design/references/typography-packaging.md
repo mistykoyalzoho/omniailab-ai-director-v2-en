@@ -37,7 +37,7 @@ Talking-head visual hard lock: `CAPTION_TRACK` must provide basic subtitles that
 
 Before the settings inquiry, use only this file and do not pre-read References. After the user completes all settings and before writing each final prompt, use reference reading to read on the spot, once only:
 
-- [h3-execution-grammar.md](h3-execution-grammar.md): Chinese generation instruction structure, copy, composition states, timeline, global checks, and the 7000-character hard cap.
+- [h3-execution-grammar.md](h3-execution-grammar.md): English generation instruction structure, copy, composition states, timeline, global checks, and the 7000-character hard cap.
 - [subject-packaging-system.md](subject-packaging-system.md): this subject, space mode, and talking-head or source-footage permissions.
 - [typography-system-library.md](typography-system-library.md): type roles, color schemes, graphic components, spatial relationships, and motion grammar.
 - [music-direction-library.md](music-direction-library.md): the music materials and cues for the selected style.
